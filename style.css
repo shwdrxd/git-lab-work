@@ -19,3 +19,7 @@ body {
 .eyebrow { color: #5268c8; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
 button { padding: 12px 20px; border: 0; border-radius: 10px; color: white; background: #5268c8; cursor: pointer; }
 #message { min-height: 24px; color: #286347; }
+
+/* Улучшение оформления карточки */
+.card { border: 1px solid #dce3f2; }
+button:hover { background: #3d50a8; }
